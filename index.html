@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MyJourney</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">HK</span>
+                <h2>MyJourney</h2>
+            </div>
+
+            <p class="menu-label">WORKSPACE</p>
+
+            <nav>
+
+                <button class="nav-btn active" data-page="dashboard">
+                    ◈ Dashboard
+                </button>
+
+                <button class="nav-btn" data-page="portfolio">
+                    ◉ My Portfolio
+                </button>
+
+                <button class="nav-btn" data-page="jobs">
+                    ▣ Job Applications
+                </button>
+
+                <button class="nav-btn" data-page="reminders">
+                    ◷ Reminders
+                </button>
+
+                <button class="nav-btn" data-page="travel">
+                    ✈ Travel Planner
+                </button>
+
+                <button class="nav-btn" data-page="skills">
+                    ◈ Skills Tracker
+                </button>
+
+                <button class="nav-btn" data-page="cricket">
+                    🏏 Cricket Manager
+                </button>
+
+                <button class="nav-btn" data-page="notes">
+                    ▤ Personal Notes
+                </button>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Personal Management System</p>
+                <span>Version 1.0</span>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main">
+
+            <header class="topbar">
+
+                <div>
+                    <p class="date-text" id="currentDate"></p>
+                    <h2 id="pageTitle">Dashboard</h2>
+                </div>
+
+                <div class="profile">
+                    <div class="avatar">H</div>
+
+                    <div>
+                        <strong>Hemanth</strong>
+                        <small>Personal Workspace</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <div class="content">
+
+
+                <!-- DASHBOARD -->
+
+                <section class="page active" id="dashboard">
+
+                    <div class="welcome">
+                        <div>
+                            <p class="welcome-tag">YOUR PERSONAL WORKSPACE</p>
+
+                            <h1>Welcome back, Hemanth! 👋</h1>
+
+                            <p>
+                                Organise your career, manage your goals
+                                and make every day productive.
+                            </p>
+                        </div>
+
+                        <div class="welcome-icon">🚀</div>
+                    </div>
+
+
+                    <div class="stats-grid">
+
+                        <div class="stat-card">
+                            <span>Job Applications</span>
+                            <h2 id="jobCount">0</h2>
+                            <small>Total applications</small>
+                        </div>
+
+                        <div class="stat-card">
+                            <span>Upcoming Tasks</span>
+                            <h2 id="taskCount">0</h2>
+                            <small>Pending activities</small>
+                        </div>
+
+                        <div class="stat-card">
+                            <span>Skills Learning</span>
+                            <h2 id="skillCount">0</h2>
+                            <small>Skills being developed</small>
+                        </div>
+
+                        <div class="stat-card">
+                            <span>Upcoming Trips</span>
+                            <h2 id="tripCount">0</h2>
+                            <small>Planned trips</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="dashboard-grid">
+
+                        <div class="panel">
+
+                            <div class="panel-heading">
+                                <h3>Upcoming Activities</h3>
+                            </div>
+
+                            <div id="upcomingActivities">
+                                <p class="empty">No upcoming activities.</p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="panel">
+
+                            <div class="panel-heading">
+                                <h3>Quick Actions</h3>
+                            </div>
+
+                            <div class="quick-actions">
+
+                                <button onclick="showPage('jobs')">
+                                    + Add Job Application
+                                </button>
+
+                                <button onclick="showPage('reminders')">
+                                    + Create Reminder
+                                </button>
+
+                                <button onclick="showPage('travel')">
+                                    + Plan a Trip
+                                </button>
+
+                                <button onclick="showPage('skills')">
+                                    + Add New Skill
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="panel">
+                        <h3>My Daily Focus</h3>
+
+                        <p class="muted">
+                            Your productivity starts with completing small tasks.
+                        </p>
+
+                        <div class="focus-progress">
+                            <div id="focusBar"></div>
+                        </div>
+
+                        <p id="focusText">0% tasks completed</p>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- PORTFOLIO -->
+
+                <section class="page" id="portfolio">
+
+                    <div class="section-heading">
+                        <h1>My Portfolio</h1>
+                        <p>Your professional identity and achievements.</p>
+                    </div>
+
+                    <div class="panel">
+
+                        <div class="portfolio-header">
+                            <div class="portfolio-avatar">H</div>
+
+                            <div>
+                                <h2 id="portfolioName">Hemanth Kumar R</h2>
+                                <p>Computer Science Engineer | Aspiring Software Developer</p>
+                            </div>
+                        </div>
+
+                        <h3>About Me</h3>
+
+                        <p>
+                            I am a Computer Science Engineering graduate
+                            interested in software development, web technologies,
+                            programming and emerging technologies.
+                            I enjoy learning new skills and building practical projects.
+                        </p>
+
+                        <h3>Education</h3>
+
+                        <p>BTech – Computer Science Engineering</p>
+                        <p>Atria Institute of Technology</p>
+
+                        <h3>Technical Skills</h3>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>Python</span>
+                            <span>Java</span>
+                            <span>DBMS</span>
+                        </div>
+
+                        <h3>Projects</h3>
+
+                        <div class="project-card">
+                            <h4>Real-Time Pothole & Speed Hump Detection</h4>
+                            <p>YOLOv12, Python and OpenCV.</p>
+                        </div>
+
+                        <div class="project-card">
+                            <h4>AI Content Generator Platform</h4>
+                            <p>AI-based content generation project.</p>
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- JOB APPLICATIONS -->
+
+                <section class="page" id="jobs">
+
+                    <div class="section-heading">
+                        <h1>Job Applications</h1>
+                        <p>Keep track of your career opportunities.</p>
+                    </div>
+
+                    <div class="panel">
+
+                        <h3>Add New Application</h3>
+
+                        <form id="jobForm" class="form-grid">
+
+                            <input id="company" placeholder="Company Name" required>
+
+                            <input id="role" placeholder="Job Role" required>
+
+                            <input id="jobDate" type="date" required>
+
+                            <select id="jobStatus">
+                                <option>Applied</option>
+                                <option>Assessment</option>
+                                <option>Interview Scheduled</option>
+                                <option>Selected</option>
+                                <option>Rejected</option>
+                            </select>
+
+                            <input id="interviewDate" type="date">
+
+                            <input id="jobNotes" placeholder="Notes (optional)">
+
+                            <button type="submit" class="primary-btn">
+                                Add Application
+                            </button>
+
+                        </form>
+
+                    </div>
+
+
+                    <div class="panel">
+
+                        <h3>Application History</h3>
+
+                        <div class="table-wrapper">
+
+                            <table>
+
+                                <thead>
+                                    <tr>
+                                        <th>Company</th>
+                                        <th>Role</th>
+                                        <th>Date</th>
+                                        <th>Status</th>
+                                        <th>Interview</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="jobList"></tbody>
+
+                            </table>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- REMINDERS -->
+
+                <section class="page" id="reminders">
+
+                    <div class="section-heading">
+                        <h1>Reminders & Daily Planner</h1>
+                        <p>Never miss an important activity.</p>
+                    </div>
+
+                    <div class="panel">
+
+                        <form id="taskForm" class="form-grid">
+
+                            <input id="taskName" placeholder="Enter task name" required>
+
+                            <input id="taskDate" type="date" required>
+
+                            <input id="taskTime" type="time">
+
+                            <select id="taskCategory">
+                                <option>Personal</option>
+                                <option>Career</option>
+                                <option>Interview</option>
+                                <option>Learning</option>
+                                <option>Cricket</option>
+                                <option>Travel</option>
+                            </select>
+
+                            <button class="primary-btn">
+                                Add Reminder
+                            </button>
+
+                        </form>
+
+                    </div>
+
+
+                    <div class="panel">
+
+                        <h3>My Tasks</h3>
+
+                        <div id="taskList"></div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- TRAVEL -->
+
+                <section class="page" id="travel">
+
+                    <div class="section-heading">
+                        <h1>Travel Planner</h1>
+                        <p>Plan your next adventure.</p>
+                    </div>
+
+                    <div class="panel">
+
+                        <form id="travelForm" class="form-grid">
+
+                            <input id="destination" placeholder="Destination" required>
+
+                            <input id="travelStart" type="date" required>
+
+                            <input id="travelEnd" type="date" required>
+
+                            <input id="travelBudget" type="number" placeholder="Budget ₹" min="0">
+
+                            <input id="travellers" type="number" placeholder="Number of travellers" min="1">
+
+                            <button class="primary-btn">
+                                Save Travel Plan
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <div class="panel">
+
+                        <h3>My Travel Plans</h3>
+
+                        <div id="travelList" class="card-list"></div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- SKILLS -->
+
+                <section class="page" id="skills">
+
+                    <div class="section-heading">
+                        <h1>Skills Development</h1>
+                        <p>Improve your technical knowledge every day.</p>
+                    </div>
+
+                    <div class="panel">
+
+                        <form id="skillForm" class="form-grid">
+
+                            <input id="skillName" placeholder="Skill Name" required>
+
+                            <input id="skillProgress" type="number"
+                                placeholder="Progress (%)" min="0" max="100" required>
+
+                            <input id="skillGoal" placeholder="Learning Goal">
+
+                            <button class="primary-btn">
+                                Add Skill
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <div class="panel">
+
+                        <h3>My Skills</h3>
+
+                        <div id="skillList"></div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- CRICKET -->
+
+                <section class="page" id="cricket">
+
+                    <div class="section-heading">
+                        <h1>Cricket Manager 🏏</h1>
+                        <p>Manage your matches, practice and tournaments.</p>
+                    </div>
+
+                    <div class="panel">
+
+                        <form id="cricketForm" class="form-grid">
+
+                            <input id="matchName" placeholder="Match / Team Name" required>
+
+                            <input id="matchDate" type="date" required>
+
+                            <input id="matchLocation" placeholder="Ground / Location">
+
+                            <select id="matchType">
+                                <option>Practice</option>
+                                <option>Tournament</option>
+                                <option>Friendly Match</option>
+                            </select>
+
+                            <button class="primary-btn">
+                                Add Cricket Event
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <div class="panel">
+
+                        <h3>Upcoming Cricket Events</h3>
+
+                        <div id="cricketList" class="card-list"></div>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- NOTES -->
+
+                <section class="page" id="notes">
+
+                    <div class="section-heading">
+                        <h1>Personal Notes</h1>
+                        <p>Keep your ideas and important information together.</p>
+                    </div>
+
+                    <div class="panel">
+
+                        <form id="noteForm">
+
+                            <input id="noteTitle" placeholder="Note Title" required>
+
+                            <textarea id="noteContent"
+                                placeholder="Write your notes here..."
+                                required></textarea>
+
+                            <button class="primary-btn">
+                                Save Note
+                            </button>
+
+                        </form>
+
+                    </div>
+
+                    <div class="panel">
+
+                        <h3>Saved Notes</h3>
+
+                        <div id="noteList" class="card-list"></div>
+
+                    </div>
+
+                </section>
+
+
+            </div>
+
+        </main>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
